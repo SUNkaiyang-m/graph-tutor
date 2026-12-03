@@ -217,6 +217,9 @@ export function attachPanZoom(svgEl) {
   let tx = 0;
   let ty = 0;
   let dragging = false;
+  let dragMoved = false;
+  let downX = 0;
+  let downY = 0;
   let lastX = 0;
   let lastY = 0;
 
@@ -261,15 +264,23 @@ export function attachPanZoom(svgEl) {
   };
 
   const onPointerDown = (ev) => {
+    // Only capture the pointer for background presses. Capturing on a
+    // node press retargets pointerup/mouseup/click to the <svg>, so the
+    // node's click handler never fires and the node can't be selected.
+    const onNode = ev.target?.closest?.('.graph-node');
     dragging = true;
+    dragMoved = false;
+    downX = ev.clientX;
+    downY = ev.clientY;
     lastX = ev.clientX;
     lastY = ev.clientY;
     svgEl.classList.add('dragging');
-    svgEl.setPointerCapture(ev.pointerId);
+    if (!onNode) svgEl.setPointerCapture(ev.pointerId);
   };
 
   const onPointerMove = (ev) => {
     if (!dragging) return;
+    if (Math.abs(ev.clientX - downX) + Math.abs(ev.clientY - downY) > 5) dragMoved = true;
     tx += ev.clientX - lastX;
     ty += ev.clientY - lastY;
     lastX = ev.clientX;
@@ -278,6 +289,12 @@ export function attachPanZoom(svgEl) {
   };
 
   const onPointerUp = () => {
+    // A drag that started on a node must not select it on release:
+    // swallow the click that follows a real drag (capture phase, so
+    // it runs before the node's own click handler).
+    if (dragging && dragMoved) {
+      svgEl.addEventListener('click', (e) => e.stopPropagation(), { capture: true, once: true });
+    }
     dragging = false;
     svgEl.classList.remove('dragging');
   };
