@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GraphTutor — Multi-Agent Knowledge Graph Tutor</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- ============ TOP BAR ============ -->
+    <header id="topbar">
+      <div class="brand">
+        <span class="logo">⬡</span>
+        <h1>GraphTutor</h1>
+        <span class="tagline">Multi-Agent Knowledge Graph Tutor</span>
+      </div>
+      <div class="top-actions">
+        <div class="mode-toggle" role="group" aria-label="Mode">
+          <button id="mode-demo" class="mode-btn active" type="button">Demo Mode</button>
+          <button id="mode-live" class="mode-btn" type="button">Live Mode</button>
+        </div>
+        <button id="btn-api-key" class="btn btn-secondary" type="button">API Key</button>
+        <button id="btn-export" class="btn btn-secondary" type="button">Export</button>
+        <button id="btn-import" class="btn btn-secondary" type="button">Import</button>
+        <button id="btn-reset" class="btn btn-danger" type="button">Reset</button>
+      </div>
+    </header>
+
+    <div id="workspace">
+      <!-- ============ LEFT PANEL: INPUT ============ -->
+      <aside id="left-panel" class="panel">
+        <h2>Course Input</h2>
+
+        <label for="syllabus-input">Syllabus text</label>
+        <textarea id="syllabus-input" rows="10"
+          placeholder="Paste the course syllabus here…&#10;（在此粘贴课程大纲文本）"></textarea>
+
+        <label for="file-upload" class="btn btn-secondary file-label">Upload .txt / .md file</label>
+        <input id="file-upload" type="file" accept=".txt,.md" hidden />
+
+        <button id="btn-sample" class="btn btn-secondary" type="button">Load sample course</button>
+
+        <div class="api-key-row">
+          <label for="api-key-input">API key (stored locally only)</label>
+          <input id="api-key-input" type="password" placeholder="sk-…" autocomplete="off" />
+          <label for="endpoint-input">LLM endpoint</label>
+          <input id="endpoint-input" type="text" placeholder="https://api.deepseek.com" autocomplete="off" />
+          <label for="model-input">Model</label>
+          <input id="model-input" type="text" placeholder="deepseek-chat" autocomplete="off" />
+          <p class="hint">Bring-your-own-key. Never leaves your browser except to the configured endpoint.</p>
+        </div>
+
+        <button id="btn-run" class="btn btn-primary" type="button">▶ Run pipeline</button>
+        <button id="btn-clear-input" class="btn btn-secondary" type="button">Clear input</button>
+        <p id="pipeline-status" class="status">Idle — load a course and run the pipeline.</p>
+        <div id="pipeline-recovery" hidden>
+          <button id="btn-retry" class="btn btn-secondary" type="button">Retry</button>
+          <button id="btn-run-demo" class="btn btn-secondary" type="button">Run Demo Mode</button>
+        </div>
+      </aside>
+
+      <!-- ============ CENTER: GRAPH CANVAS ============ -->
+      <main id="center-panel">
+        <div id="graph-toolbar">
+          <span class="toolbar-label">Knowledge Graph</span>
+          <div class="layer-filters" id="layer-filters">
+            <label><input type="checkbox" data-layer="1" checked /> L1 Course</label>
+            <label><input type="checkbox" data-layer="2" checked /> L2 Module</label>
+            <label><input type="checkbox" data-layer="3" checked /> L3 Unit</label>
+            <label><input type="checkbox" data-layer="4" checked /> L4 Concept</label>
+            <label><input type="checkbox" data-layer="5" checked /> L5 Sub-concept</label>
+            <label><input type="checkbox" data-layer="6" checked /> L6 Ability</label>
+          </div>
+          <div class="zoom-controls">
+            <button id="btn-zoom-in" class="btn btn-icon" type="button" title="Zoom in">+</button>
+            <button id="btn-zoom-out" class="btn btn-icon" type="button" title="Zoom out">−</button>
+            <button id="btn-zoom-reset" class="btn btn-icon" type="button" title="Reset view">⟲</button>
+          </div>
+        </div>
+        <div id="graph-container">
+          <svg id="graph-svg" role="img" aria-label="Knowledge graph canvas">
+            <g id="graph-viewport"></g>
+          </svg>
+          <div id="graph-empty" class="empty-state">
+            No graph yet. Load the sample course or run the pipeline.
+          </div>
+        </div>
+      </main>
+
+      <!-- ============ RIGHT PANEL: TABS ============ -->
+      <aside id="right-panel" class="panel">
+        <div class="tabs" role="tablist">
+          <button id="tab-node" class="tab active" type="button" role="tab">Node details</button>
+          <button id="tab-quiz" class="tab" type="button" role="tab">Quiz</button>
+          <button id="tab-plan" class="tab" type="button" role="tab">Study plan</button>
+        </div>
+        <div id="tab-node-panel" class="tab-panel active">
+          <p class="hint">Click a node in the graph to see its details.</p>
+        </div>
+        <div id="tab-quiz-panel" class="tab-panel">
+          <p class="hint">Run the pipeline to generate quiz questions.</p>
+        </div>
+        <div id="tab-plan-panel" class="tab-panel">
+          <p class="hint">Run the pipeline to generate a study plan.</p>
+        </div>
+      </aside>
+    </div>
+
+    <!-- ============ BOTTOM PANEL: AGENT ACTIVITY LOG ============ -->
+    <footer id="bottom-panel">
+      <div class="log-header">
+        <h2>Agent Activity</h2>
+        <button id="btn-clear-log" class="btn btn-icon" type="button" title="Clear log">✕</button>
+      </div>
+      <ol id="agent-log" aria-live="polite"></ol>
+    </footer>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

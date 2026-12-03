@@ -1,0 +1,223 @@
+{
+  "results": [
+    {
+      "name": "page loads, no console errors on load",
+      "ok": true,
+      "detail": "[][]"
+    },
+    {
+      "name": "no failed requests on load",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Load sample course fills textarea",
+      "ok": true,
+      "detail": "10033 chars"
+    },
+    {
+      "name": "graph renders 235 nodes",
+      "ok": true,
+      "detail": "235 nodes"
+    },
+    {
+      "name": "graph renders 287 edges",
+      "ok": true,
+      "detail": "287 edges"
+    },
+    {
+      "name": "legend present with 5 items",
+      "ok": true,
+      "detail": "5 items"
+    },
+    {
+      "name": "activity log has per-agent start/done entries in order",
+      "ok": true,
+      "detail": "[\"7:17:20 AM[orchestrator]Pipeline started.\",\"7:17:20 AM[orchestrator]Demo Mode: loading pre-baked demo data.\",\"7:17:20 AM[extractor]Demo: extracting concepts from the sample syllabus (pre-baked).\",\"7:17:20 AM[extractor]Demo: extracted 234 nodes from pre-baked data.\",\"7:17:20 AM[graphBuilder]Demo: validating the pre-baked graph as a DAG.\",\"7:17:20 AM[graphBuilder]Demo: graph validated — 235 nodes, 287 edges, DAG OK.\",\"7:17:20 AM[quizAgent]Demo: generating quiz questions (pre-baked).\",\"7:17:20 AM[quizAgent]Demo: quiz loaded — 20 questions.\",\"7:17:20 AM[planner]Demo: generating a study plan (pre-baked).\",\"7:17:20 AM[planner]Demo: study plan loaded — 8 sessions.\",\"7:17:20 AM[orchestrator]Demo Mode: pipeline complete.\"]"
+    },
+    {
+      "name": "graph fits in view on first render",
+      "ok": true,
+      "detail": "{\"tx\":265.1799660441426,\"ty\":2.842170943040401e-14,\"scale\":0.07606112054329371,\"cw\":1310,\"ch\":5890,\"vw\":630,\"vh\":448.203125,\"fitsW\":true,\"fitsH\":true}"
+    },
+    {
+      "name": "diagnostic entry screen shown",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "diagnostic shows a real demo question",
+      "ok": true,
+      "detail": "请按“工业数据采集与边缘服务概述”的能力要求，说明学习这一知识点后应当能够做到哪三件事。"
+    },
+    {
+      "name": "diagnostic feedback shows correct + explanation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "diagnostic correct answer: mastery +25 (clamped 100)",
+      "ok": true,
+      "detail": "65 → 90"
+    },
+    {
+      "name": "graph node re-colors after answer",
+      "ok": true,
+      "detail": "fill=#81c995"
+    },
+    {
+      "name": "detail panel shows node label/layer/mastery",
+      "ok": true,
+      "detail": "数据采集卡认知Layer 4 · concept · id c4Mastery: 86%能力要求：能区分Wi-Fi、网关、LoRa三类数据采集卡的接口与功能，为后续安装接线奠定基础子知识点 3 个对应课时：所属单元 2 学时Contains"
+    },
+    {
+      "name": "detail panel has Quiz this node button",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "single-node correct answer: mastery +20 (clamped 100)",
+      "ok": true,
+      "detail": "86 → 100"
+    },
+    {
+      "name": "plan view shows 8 demo sessions, 430 min total",
+      "ok": true,
+      "detail": "{\"sessions\":8,\"total\":430,\"header\":\"8 sessions · 430 minutes total本次学习计划共 8 个会话、合计 430 分钟，按先修深度分层、每层内掌握度从低到高排列（先补最弱的环节，再推进后续内容）；最薄弱的环节集中在 HTTP 协议（掌握度 15%）、Java 持久层框架（掌握度 15%）、边缘数据存储与数据库基础（掌握度 20%），其中模块四、模块五整体掌握度最低，需重点投入；每完成一个会话后用对应测验复核。\"}"
+    },
+    {
+      "name": "plan respects prerequisite order",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "mastery persists across reload",
+      "ok": true,
+      "detail": "90 → 90"
+    },
+    {
+      "name": "graph restored after reload (235 nodes)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export downloads a JSON file",
+      "ok": true,
+      "detail": "graphtutor-export-2026-12-03.json"
+    },
+    {
+      "name": "exported file: version 1, 235 nodes, mastery present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "import round-trips (status + 235 nodes)",
+      "ok": true,
+      "detail": "Imported graphtutor-export-2026-12-03.json."
+    },
+    {
+      "name": "invalid import rejected with message, state unchanged",
+      "ok": true,
+      "detail": "Import rejected: Import rejected: expected version 1, got 99."
+    },
+    {
+      "name": "oversized upload rejected with message",
+      "ok": true,
+      "detail": "Rejected \"gt-big.txt\": file is larger than 1 MB. Nothing was loaded."
+    },
+    {
+      "name": "wrong-extension upload rejected",
+      "ok": true,
+      "detail": "Rejected \"gt-evil.exe\": only .txt / .md files are accepted. Nothing was loaded."
+    },
+    {
+      "name": "live run with no key blocked before any network call",
+      "ok": true,
+      "detail": "Live Mode needs an API key. Add one in the left panel or switch to Demo Mode."
+    },
+    {
+      "name": "bad key shows error + recovery buttons",
+      "ok": true,
+      "detail": "{\"hidden\":false,\"status\":\"Pipeline failed: extractor failed: Network error calling https://api.deepseek.com: Failed to fetch\"}"
+    },
+    {
+      "name": "Run Demo Mode from recovery completes the pipeline",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zero console errors from page load through Demo Mode flows",
+      "ok": true,
+      "detail": "[\"Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED\",\"Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED\",\"Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED\",\"Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED\",\"Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED\"]"
+    },
+    {
+      "name": "all console errors are sandbox tunnel failures to DeepSeek (expected in this env)",
+      "ok": true,
+      "detail": "[\"Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED\",\"Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED\",\"Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED\"]"
+    },
+    {
+      "name": "zero page errors overall",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "no failed requests except expected DeepSeek failures",
+      "ok": true,
+      "detail": "[] | deepseek: [\"https://api.deepseek.com/chat/completions :: net::ERR_TUNNEL_CONNECTION_FAILED\",\"https://api.deepseek.com/chat/completions :: net::ERR_TUNNEL_CONNECTION_FAILED\",\"https://api.deepseek.com/chat/completions :: net::ERR_TUNNEL_CONNECTION_FAILED\"]"
+    }
+  ],
+  "report": {
+    "consoleErrors": [
+      "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+      "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+      "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+      "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+      "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+      "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+      "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+      "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+      "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+    ],
+    "pageErrors": [],
+    "failedRequests": [
+      "https://api.deepseek.com/chat/completions :: net::ERR_TUNNEL_CONNECTION_FAILED",
+      "https://api.deepseek.com/chat/completions :: net::ERR_TUNNEL_CONNECTION_FAILED",
+      "https://api.deepseek.com/chat/completions :: net::ERR_TUNNEL_CONNECTION_FAILED",
+      "https://api.deepseek.com/chat/completions :: net::ERR_TUNNEL_CONNECTION_FAILED",
+      "https://api.deepseek.com/chat/completions :: net::ERR_TUNNEL_CONNECTION_FAILED",
+      "https://api.deepseek.com/chat/completions :: net::ERR_TUNNEL_CONNECTION_FAILED",
+      "https://api.deepseek.com/chat/completions :: net::ERR_TUNNEL_CONNECTION_FAILED",
+      "https://api.deepseek.com/chat/completions :: net::ERR_TUNNEL_CONNECTION_FAILED",
+      "https://api.deepseek.com/chat/completions :: net::ERR_TUNNEL_CONNECTION_FAILED",
+      "https://api.deepseek.com/chat/completions :: net::ERR_TUNNEL_CONNECTION_FAILED",
+      "https://api.deepseek.com/chat/completions :: net::ERR_TUNNEL_CONNECTION_FAILED",
+      "https://api.deepseek.com/chat/completions :: net::ERR_TUNNEL_CONNECTION_FAILED",
+      "https://api.deepseek.com/chat/completions :: net::ERR_TUNNEL_CONNECTION_FAILED",
+      "https://api.deepseek.com/chat/completions :: net::ERR_TUNNEL_CONNECTION_FAILED",
+      "https://api.deepseek.com/chat/completions :: net::ERR_TUNNEL_CONNECTION_FAILED",
+      "https://api.deepseek.com/chat/completions :: net::ERR_TUNNEL_CONNECTION_FAILED",
+      "https://api.deepseek.com/chat/completions :: net::ERR_TUNNEL_CONNECTION_FAILED",
+      "https://api.deepseek.com/chat/completions :: net::ERR_TUNNEL_CONNECTION_FAILED"
+    ],
+    "deepseekRequests": [
+      "https://api.deepseek.com/chat/completions",
+      "https://api.deepseek.com/chat/completions",
+      "https://api.deepseek.com/chat/completions",
+      "https://api.deepseek.com/chat/completions",
+      "https://api.deepseek.com/chat/completions",
+      "https://api.deepseek.com/chat/completions",
+      "https://api.deepseek.com/chat/completions",
+      "https://api.deepseek.com/chat/completions",
+      "https://api.deepseek.com/chat/completions",
+      "https://api.deepseek.com/chat/completions",
+      "https://api.deepseek.com/chat/completions",
+      "https://api.deepseek.com/chat/completions",
+      "https://api.deepseek.com/chat/completions",
+      "https://api.deepseek.com/chat/completions",
+      "https://api.deepseek.com/chat/completions",
+      "https://api.deepseek.com/chat/completions",
+      "https://api.deepseek.com/chat/completions",
+      "https://api.deepseek.com/chat/completions"
+    ]
+  }
+}

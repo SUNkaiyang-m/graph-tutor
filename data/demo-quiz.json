@@ -1,0 +1,255 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "nodeId": "c4",
+      "kind": "mcq",
+      "question": "根据“数据采集卡认知”的要求，平台使用的三类数据采集卡是哪三类？",
+      "choices": [
+        "Wi-Fi、网关、LoRa 三类数据采集卡",
+        "Wi-Fi、以太网、蓝牙三类数据采集卡",
+        "网关、LoRa、ZigBee 三类数据采集卡",
+        "Wi-Fi、网关、4G 三类数据采集卡"
+      ],
+      "answer": 0,
+      "explanation": "能力要求原文：能区分 Wi-Fi、网关、LoRa 三类数据采集卡的接口与功能，为后续安装接线奠定基础。"
+    },
+    {
+      "id": "q2",
+      "nodeId": "c1",
+      "kind": "short",
+      "question": "请按“工业数据采集与边缘服务概述”的能力要求，说明学习这一知识点后应当能够做到哪三件事。",
+      "answer": "能说明工业数据采集与边缘服务的概念、系统边界与典型应用场景。",
+      "explanation": "能力要求原文：能说明工业数据采集与边缘服务的概念、系统边界与典型应用场景。答出概念、系统边界、典型应用场景三点即为完整。"
+    },
+    {
+      "id": "q3",
+      "nodeId": "c16",
+      "kind": "mcq",
+      "question": "学习“Modbus通信协议”后，学生应当能够做到以下哪一项？",
+      "choices": [
+        "解析 Modbus 报文的功能码与寄存器地址，并说明 Modbus RTU 与 Modbus TCP 的差异",
+        "编写 Modbus 从站的硬件驱动芯片程序并烧录固件",
+        "说明 Modbus 协议的全部历史版本演变过程",
+        "仅能背诵 Modbus 报文的固定帧长度"
+      ],
+      "answer": 0,
+      "explanation": "能力要求原文：能解析 Modbus 报文的功能码与寄存器地址，说明 Modbus RTU 与 Modbus TCP 的差异。"
+    },
+    {
+      "id": "q4",
+      "nodeId": "c19",
+      "kind": "short",
+      "question": "请按“Wi-Fi通信协议”的能力要求，写出学习这一知识点后应当说明的内容。",
+      "answer": "能说明 Wi-Fi 技术标准、AP/STA 网络拓扑与无线传输组网方式。",
+      "explanation": "能力要求原文：能说明 Wi-Fi 技术标准、AP/STA 网络拓扑与无线传输组网方式。答出技术标准、AP/STA 网络拓扑、无线传输组网方式即为完整。"
+    },
+    {
+      "id": "q5",
+      "nodeId": "c33",
+      "kind": "mcq",
+      "question": "“MQTT通信协议”这一知识点要求学生说明以下哪些内容？",
+      "choices": [
+        "MQTT 发布/订阅模型、主题与 QoS 等级、报文结构与会话机制",
+        "MQTT 服务器的硬件选型与机房布线规范",
+        "MQTT 与 HTTP 的报文逐字节对照表",
+        "MQTT 客户端的界面美化与皮肤设置"
+      ],
+      "answer": 0,
+      "explanation": "能力要求原文：能说明 MQTT 发布/订阅模型、主题与 QoS 等级、报文结构与会话机制。"
+    },
+    {
+      "id": "q6",
+      "nodeId": "c28",
+      "kind": "short",
+      "question": "请按“MongoDB数据库基础”的能力要求，写出应当说明的数据库特点与数据模型。",
+      "answer": "能说明 NoSQL 文档型数据库特点，以及集合、文档、BSON 数据模型。",
+      "explanation": "能力要求原文：能说明 NoSQL 文档型数据库特点以及集合、文档、BSON 数据模型。"
+    },
+    {
+      "id": "q7",
+      "nodeId": "c36",
+      "kind": "mcq",
+      "question": "学习“边缘数据存储与数据库基础”后，学生应当能够做到以下哪一项？",
+      "choices": [
+        "说明边缘数据存储需求与方案，对比关系型数据库与键值数据库的适用场景",
+        "独立设计一款全新的关系型数据库管理系统",
+        "仅会背诵关系型数据库的发展历史",
+        "直接替代运维人员完成生产数据库的备份恢复"
+      ],
+      "answer": 0,
+      "explanation": "能力要求原文：能说明边缘数据存储需求与方案，对比关系型数据库与键值数据库的适用场景。"
+    },
+    {
+      "id": "q8",
+      "nodeId": "c39",
+      "kind": "short",
+      "question": "请按“Java持久层框架”的能力要求，写出应当说明的两个要点。",
+      "answer": "能说明 Java 持久层框架的作用与 ORM 对象关系映射思想。",
+      "explanation": "能力要求原文：能说明 Java 持久层框架的作用与 ORM 对象关系映射思想。"
+    },
+    {
+      "id": "q9",
+      "nodeId": "c42",
+      "kind": "mcq",
+      "question": "“HTTP协议”这一知识点要求学生说明以下哪些内容？",
+      "choices": [
+        "HTTP 报文结构、常用请求方法及其响应状态码含义",
+        "HTTP 协议发明人的生平与全部论文",
+        "HTTP 服务器机房的空调与消防配置",
+        "HTTP 报文在光纤中的物理传输速度"
+      ],
+      "answer": 0,
+      "explanation": "能力要求原文：能说明 HTTP 报文结构、常用请求方法及其响应状态码含义。"
+    },
+    {
+      "id": "q10",
+      "nodeId": "c44",
+      "kind": "short",
+      "question": "请按“边缘服务接口规范与测试”的能力要求，写出完成接口开发包发布前后应当做的两件事。",
+      "answer": "能完成接口开发包的编译、打包与发布，并使用接口测试工具验证接口功能。",
+      "explanation": "能力要求原文：能完成接口开发包的编译、打包与发布，并使用接口测试工具验证接口功能。"
+    },
+    {
+      "id": "q11",
+      "nodeId": "c2",
+      "kind": "mcq",
+      "question": "学习“平台总体架构与软硬件组成”后，学生应当能够做到以下哪一项？",
+      "choices": [
+        "对照平台实物指出各硬件单元的组成与连接关系，说明软件功能模块的作用",
+        "独立生产平台所用的全部硬件单元",
+        "仅会复述平台的外观颜色与尺寸",
+        "绕开平台软件直接修改硬件电路"
+      ],
+      "answer": 0,
+      "explanation": "能力要求原文：能对照平台实物指出各硬件单元的组成与连接关系，说明软件功能模块的作用。"
+    },
+    {
+      "id": "q12",
+      "nodeId": "c7",
+      "kind": "mcq",
+      "question": "“Wi-Fi数据采集卡安装与接线”要求完成以下哪一组设备的安装与接线？",
+      "choices": [
+        "RS485 转 Wi-Fi 模块、AP 管理器、无线 AP",
+        "西门子 PLC、RS485 转 LoRa 模块、LoRa 网关",
+        "智能网关、OPC UA 服务器、RS485 转以太网模块",
+        "智能电表、温湿度传感器、RFID 读写设备"
+      ],
+      "answer": 0,
+      "explanation": "能力要求原文：能完成 RS485 转 Wi-Fi 模块、AP 管理器、无线 AP 的安装与接线，实现设备间物理连通。"
+    },
+    {
+      "id": "q13",
+      "nodeId": "c10",
+      "kind": "mcq",
+      "question": "“网关数据采集卡安装与接线”要求完成以下哪一组设备的安装与接线？",
+      "choices": [
+        "智能网关、OPC UA 服务器、RS485 转以太网模块",
+        "RS485 转 Wi-Fi 模块、AP 管理器、无线 AP",
+        "西门子 PLC、RS485 转 LoRa 模块、LoRa 网关",
+        "MongoDB 服务端、NoSQLBooster、Redis 服务端"
+      ],
+      "answer": 0,
+      "explanation": "能力要求原文：能完成智能网关、OPC UA 服务器、RS485 转以太网模块的安装与接线。"
+    },
+    {
+      "id": "q14",
+      "nodeId": "c13",
+      "kind": "mcq",
+      "question": "“LoRa数据采集卡安装与接线”要求完成以下哪一组设备的安装与接线？",
+      "choices": [
+        "西门子 PLC、RS485 转 LoRa 模块、LoRa 网关",
+        "智能网关、OPC UA 服务器、RS485 转以太网模块",
+        "RS485 转 Wi-Fi 模块、AP 管理器、无线 AP",
+        "Eclipse 开发工具、JDK、Spring Boot 项目"
+      ],
+      "answer": 0,
+      "explanation": "能力要求原文：能完成西门子 PLC、RS485 转 LoRa 模块、LoRa 网关的安装与接线。"
+    },
+    {
+      "id": "q15",
+      "nodeId": "c17",
+      "kind": "mcq",
+      "question": "“工业网关配置与组网”要求完成以下哪几项配置工作？",
+      "choices": [
+        "智能网关通信参数配置、采集设备绑定与 I/O 通道配置，搭建车间数据采集链路",
+        "仅配置网关的外观主题与显示语言",
+        "仅完成网关设备的物理拆装，不做任何参数配置",
+        "只搭建车间局域网，不绑定任何采集设备"
+      ],
+      "answer": 0,
+      "explanation": "能力要求原文：能完成智能网关通信参数配置、采集设备绑定与 I/O 通道配置，搭建车间数据采集链路。"
+    },
+    {
+      "id": "q16",
+      "nodeId": "c24",
+      "kind": "mcq",
+      "question": "“LoRa数据采集实训”要求学生最终做到以下哪一项？",
+      "choices": [
+        "搭建 LoRa 数据采集系统，完成终端与网关的组网及采集结果验证",
+        "只识读 LoRa 采集卡接线图，不动手搭建系统",
+        "只完成西门子 PLC 编程，不验证采集结果",
+        "只说明 LoRa 的概念，不做任何实训操作"
+      ],
+      "answer": 0,
+      "explanation": "能力要求原文：能搭建 LoRa 数据采集系统，完成终端与网关的组网及采集结果验证。"
+    },
+    {
+      "id": "q17",
+      "nodeId": "c26",
+      "kind": "mcq",
+      "question": "“Eclipse开发工具部署”要求完成以下哪几项工作？",
+      "choices": [
+        "完成 JDK 与 Eclipse 的安装配置，新建 Spring Boot 项目并管理项目依赖",
+        "只安装 Eclipse，不安装 JDK 也不新建项目",
+        "只新建 Spring Boot 项目，不做安装配置",
+        "只管理项目依赖，不进行任何安装与新建操作"
+      ],
+      "answer": 0,
+      "explanation": "能力要求原文：能完成 JDK 与 Eclipse 的安装配置，新建 Spring Boot 项目并管理项目依赖。"
+    },
+    {
+      "id": "q18",
+      "nodeId": "c31",
+      "kind": "mcq",
+      "question": "“PLC4X驱动应用”要求调用哪两个开发包完成设备寻址与数据读写？",
+      "choices": [
+        "plc4j-driver-modbus 与 plc4j-driver-opcua",
+        "plc4j-driver-mqtt 与 plc4j-driver-http",
+        "org.eclipse.paho.client.mqttv3 与 Spring Boot",
+        "NoSQLBooster 与 DBeaver"
+      ],
+      "answer": 0,
+      "explanation": "能力要求原文：能调用 plc4j-driver-modbus、plc4j-driver-opcua 开发包完成设备寻址与数据读写。"
+    },
+    {
+      "id": "q19",
+      "nodeId": "c38",
+      "kind": "mcq",
+      "question": "“MySQL与DBeaver部署应用”要求完成以下哪几项工作？",
+      "choices": [
+        "部署 MySQL 数据库，使用 DBeaver 建库建表并编写常用 SQL 语句",
+        "部署 Redis 数据库并使用 RDM 完成键值数据读写",
+        "部署 MongoDB 服务端并使用 NoSQLBooster 操作集合",
+        "只安装 DBeaver，不部署 MySQL 也不写 SQL"
+      ],
+      "answer": 0,
+      "explanation": "能力要求原文：能部署 MySQL 数据库，使用 DBeaver 建库建表并编写常用 SQL 语句。"
+    },
+    {
+      "id": "q20",
+      "nodeId": "c43",
+      "kind": "mcq",
+      "question": "“JSON数据交互格式”要求学生做到以下哪一项？",
+      "choices": [
+        "编写与解析 JSON 数据，完成数据的序列化与反序列化",
+        "只会编写 JSON 数据，不会解析",
+        "只会解析 JSON 数据，不会编写",
+        "用 JSON 替代 HTTP 协议完成网络传输"
+      ],
+      "answer": 0,
+      "explanation": "能力要求原文：能编写与解析 JSON 数据，完成数据的序列化与反序列化。"
+    }
+  ]
+}
