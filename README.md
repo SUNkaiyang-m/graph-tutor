@@ -11,8 +11,9 @@ quiz questions, diagnose your mastery, and plan what to study next.
 
 ## Live demo
 
-- **Deployed app:** _(add the GitHub Pages URL after deploying)_
-- **Demo video:** _(add the YouTube link after recording)_
+- **Deployed app:** https://sunkaiyang-m.github.io/graph-tutor/
+- **Demo video:** _(uploading to YouTube — link to be added before Dec 7 submission)_
+- **Source code:** https://github.com/SUNkaiyang-m/graph-tutor
 - **Devpost submission:** https://zyrelyx-global-ai-hackathon.devpost.com/
 
 **Zero-setup demo:** the app ships with a **Demo Mode** that runs the whole
