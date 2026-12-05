@@ -46,7 +46,7 @@ JavaScript, HTML, CSS, SVG, DeepSeek API, OpenAI-compatible API, GitHub Pages, K
 
 - Live demo: https://sunkaiyang-m.github.io/graph-tutor/
 - Source code: https://github.com/SUNkaiyang-m/graph-tutor
-- Demo video: VIDEO_URL_TBD — upload the finished video to YouTube and paste the link here
+- Demo video: https://youtu.be/cxhxuB-0m94
 
 ## Sprint-window disclosure
 
